@@ -6,29 +6,76 @@
     <title>Contacto | Gianluca Terzoni</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <header>
-        <h1>Gianluca Terzoni</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="intereses.html">Intereses</a></li>
-                <li><a class="active" href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
+<body class="contact-page">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">GT</span>
+                <span>Gianluca Terzoni</span>
+            </a>
+            <nav class="site-nav" aria-label="Navegacion principal">
+                <a href="index.html">Inicio</a>
+                <a href="intereses.html">Intereses</a>
+                <a class="active" href="contacto.html" aria-current="page">Contacto</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section>
-            <h2>Contacto</h2>
-            <p>Podes escribirme a: <a href="mailto:gterzoni@uade.edu.ar">gterzoni@uade.edu.ar</a></p>
+    <main class="page-main">
+        <section class="page-intro">
+            <p class="eyebrow">Contacto</p>
+            <h1>Un canal simple para seguir la conversacion.</h1>
+            <p>
+                Si queres escribirme por proyectos de backend, AI, liderazgo tecnico o iniciativas que requieran
+                una mirada integral de desarrollo, este es el punto de contacto principal.
+            </p>
+        </section>
+
+        <section class="contact-layout">
+            <article class="contact-card primary">
+                <p class="card-label">Email principal</p>
+                <h2><a class="mail-link" href="mailto:gterzoni@uade.edu.ar">gterzoni@uade.edu.ar</a></h2>
+                <p>
+                    Es la forma mas directa de escribirme para conversar sobre desarrollo backend, soluciones de AI,
+                    liderazgo tecnico o acompanamiento end-to-end en proyectos de tecnologia.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="mailto:gterzoni@uade.edu.ar?subject=Contacto%20desde%20tu%20web">Escribirme</a>
+                    <a class="btn btn-secondary" href="index.html">Volver al inicio</a>
+                </div>
+            </article>
+
+            <div class="contact-stack">
+                <article class="contact-card">
+                    <p class="card-label">Temas de contacto</p>
+                    <ul class="detail-list">
+                        <li>Desarrollo backend, arquitectura de servicios e integraciones.</li>
+                        <li>Implementacion de soluciones de AI con foco en producto y operacion.</li>
+                        <li>Liderazgo tecnico, decisiones de arquitectura y acompanamiento end-to-end.</li>
+                    </ul>
+                </article>
+
+                <article class="contact-card">
+                    <p class="card-label">Perfil actual</p>
+                    <p>
+                        Backend developer y AI developer, con responsabilidad de liderazgo sobre un area de AI y
+                        participacion habitual en todas las etapas clave del ciclo de desarrollo.
+                    </p>
+                </article>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>Curso: Diseno y Desarrollo Web</p>
-        <p>Carrera: Licenciatura en Gestion de Tecnologia de la Informacion</p>
-        <p>Primer ano | 2026</p>
+    <footer class="site-footer">
+        <div class="footer-shell">
+            <p>Backend developer | AI developer | Lider de area AI | Participacion end-to-end en desarrollo</p>
+            <nav class="footer-nav" aria-label="Navegacion secundaria">
+                <a href="index.html">Inicio</a>
+                <a href="intereses.html">Intereses</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
     </footer>
 </body>
 </html>

@@ -6,34 +6,114 @@
     <title>Intereses | Gianluca Terzoni</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <header>
-        <h1>Gianluca Terzoni</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a class="active" href="intereses.html">Intereses</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
+<body class="interests-page">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">GT</span>
+                <span>Gianluca Terzoni</span>
+            </a>
+            <nav class="site-nav" aria-label="Navegacion principal">
+                <a href="index.html">Inicio</a>
+                <a class="active" href="intereses.html" aria-current="page">Intereses</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section>
-            <h2>Mis intereses</h2>
-            <ul>
-                <li>Tecnologia</li>
-                <li>Futbol</li>
-                <li>Ciclismo</li>
-                <li>Agro y campo</li>
-            </ul>
+    <main class="page-main">
+        <section class="page-intro">
+            <p class="eyebrow">Especialidades</p>
+            <h1>Areas profesionales que definen mi forma de construir tecnologia.</h1>
+            <p>
+                Mi trabajo se apoya en cuatro ejes principales: desarrollo backend, inteligencia artificial,
+                liderazgo tecnico y participacion integral en el ciclo de vida del software.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <div class="cards-grid interests-grid">
+                <article class="interest-card">
+                    <span class="tag">Backend</span>
+                    <h2>Arquitectura, logica y servicios confiables</h2>
+                    <p>
+                        Trabajo sobre APIs, integraciones, logica de negocio y estructura de servicios con foco
+                        en estabilidad, mantenibilidad y capacidad de evolucion.
+                    </p>
+                </article>
+
+                <article class="interest-card">
+                    <span class="tag">AI</span>
+                    <h2>Inteligencia artificial con aplicacion real</h2>
+                    <p>
+                        Desarrollo soluciones de AI buscando impacto concreto en producto, operacion y automatizacion,
+                        priorizando utilidad real por encima de la complejidad innecesaria.
+                    </p>
+                </article>
+
+                <article class="interest-card">
+                    <span class="tag">Liderazgo</span>
+                    <h2>Conduccion tecnica y toma de decisiones</h2>
+                    <p>
+                        Como lider de un area de AI, ordeno prioridades, acompaño al equipo y bajo decisiones
+                        tecnicas a planes de trabajo claros y ejecutables.
+                    </p>
+                </article>
+
+                <article class="interest-card">
+                    <span class="tag">Ciclo completo</span>
+                    <h2>Participacion integral en el desarrollo</h2>
+                    <p>
+                        Formo parte de todo el recorrido del proyecto: requerimientos, definiciones tecnicas,
+                        desarrollo, despliegue, validacion y evolucion posterior.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <p class="eyebrow">Forma de trabajo</p>
+                <h2>Principios que ordenan mi manera de desarrollar.</h2>
+                <p>
+                    Mas alla del stack o del tipo de proyecto, hay criterios que sostienen mi forma de trabajar:
+                    entender el problema, definir bien la solucion, ejecutar con calidad y llevarla a produccion.
+                </p>
+            </div>
+
+            <div class="values-strip">
+                <article class="value-card">
+                    <p class="mini-label">Contexto</p>
+                    <p>Entender el negocio y los requerimientos antes de definir una solucion tecnica.</p>
+                </article>
+
+                <article class="value-card">
+                    <p class="mini-label">Arquitectura</p>
+                    <p>Tomar decisiones que sostengan crecimiento, mantenibilidad y claridad tecnica.</p>
+                </article>
+
+                <article class="value-card">
+                    <p class="mini-label">Ejecucion</p>
+                    <p>Convertir definiciones en implementaciones robustas, utiles y alineadas al producto.</p>
+                </article>
+
+                <article class="value-card">
+                    <p class="mini-label">Produccion</p>
+                    <p>Llevar las soluciones hasta despliegue, seguimiento y mejora continua.</p>
+                </article>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>Curso: Diseno y Desarrollo Web</p>
-        <p>Carrera: Licenciatura en Gestion de Tecnologia de la Informacion</p>
-        <p>Primer ano | 2026</p>
+    <footer class="site-footer">
+        <div class="footer-shell">
+            <p>Backend developer | AI developer | Lider de area AI | Participacion end-to-end en desarrollo</p>
+            <nav class="footer-nav" aria-label="Navegacion secundaria">
+                <a href="index.html">Inicio</a>
+                <a href="intereses.html">Intereses</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
     </footer>
 </body>
 </html>

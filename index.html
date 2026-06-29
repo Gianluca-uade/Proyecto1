@@ -3,32 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gianluca Terzoni | Pagina personal</title>
+    <title>Gianluca Terzoni | Perfil profesional</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <header>
-        <h1>Gianluca Terzoni</h1>
-        <nav>
-            <ul>
-                <li><a class="active" href="index.html">Inicio</a></li>
-                <li><a href="intereses.html">Intereses</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
+<body class="home-page">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">GT</span>
+                <span>Gianluca Terzoni</span>
+            </a>
+            <nav class="site-nav" aria-label="Navegacion principal">
+                <a class="active" href="index.html" aria-current="page">Inicio</a>
+                <a href="intereses.html">Intereses</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section>
-            <h2>Mi infografia personal</h2>
-            <img src="img/Gemini_Generated_Image_coutlbcoutlbcout (1).png" alt="Infografia personal de Gianluca Terzoni">
+    <main class="page-main">
+        <section class="hero-section">
+            <div class="hero-copy">
+                <p class="eyebrow">Perfil profesional</p>
+                <h1>Backend developer, AI developer y lider tecnico con foco en desarrollo end-to-end.</h1>
+                <p class="lead">
+                    Soy Gianluca Terzoni. Trabajo en desarrollo backend e inteligencia artificial, y actualmente
+                    lidero un area de AI. En los proyectos en los que participo formo parte de todo el ciclo de
+                    desarrollo: relevamiento, decisiones tecnicas, implementacion, despliegue y evolucion.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="intereses.html">Ver especialidades</a>
+                    <a class="btn btn-secondary" href="contacto.html">Ir a contacto</a>
+                </div>
+
+                <ul class="hero-badges" aria-label="Resumen del perfil">
+                    <li>Backend Development</li>
+                    <li>AI Development</li>
+                    <li>Liderazgo tecnico</li>
+                </ul>
+            </div>
+
+            <aside class="portrait-panel" aria-label="Resumen rapido del perfil">
+                <img src="img/gianluca-terzoni.jpg" alt="Retrato de Gianluca Terzoni">
+                <div class="portrait-meta">
+                    <p class="meta-kicker">Enfoque actual</p>
+                    <h2>Backend, AI y liderazgo de desarrollo</h2>
+                    <p>
+                        Un perfil orientado a construir soluciones robustas, liderar iniciativas de AI y tomar
+                        decisiones tecnicas con una mirada practica, escalable y alineada al negocio.
+                    </p>
+
+                    <ul class="facts-list">
+                        <li>
+                            <strong>Rol</strong>
+                            <span>Backend developer y AI developer</span>
+                        </li>
+                        <li>
+                            <strong>Responsabilidad</strong>
+                            <span>Lider de un area de AI</span>
+                        </li>
+                        <li>
+                            <strong>Participacion</strong>
+                            <span>Requerimientos, arquitectura, desarrollo, despliegue y mejora continua</span>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <p class="eyebrow">Valor profesional</p>
+                <h2>Una combinacion de criterio tecnico, ownership y ejecucion integral.</h2>
+                <p>
+                    Mi perfil combina backend, inteligencia artificial y liderazgo tecnico, con participacion
+                    activa en todas las etapas necesarias para llevar una idea a una solucion funcionando.
+                </p>
+            </div>
+
+            <div class="cards-grid three-up">
+                <article class="info-card">
+                    <p class="mini-label">01</p>
+                    <h3>Vision end-to-end</h3>
+                    <p>
+                        Participo desde la toma de requerimientos y el analisis del problema hasta el desarrollo,
+                        despliegue y seguimiento posterior en produccion.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <p class="mini-label">02</p>
+                    <h3>Decision tecnica</h3>
+                    <p>
+                        Evaluo alternativas, defino enfoques de arquitectura y tomo decisiones que buscan equilibrio
+                        entre calidad tecnica, velocidad de entrega y escalabilidad.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <p class="mini-label">03</p>
+                    <h3>AI aplicada</h3>
+                    <p>
+                        Lidero iniciativas de AI con foco en implementacion real, buscando convertir capacidades
+                        tecnicas en soluciones utiles, sostenibles y alineadas al producto.
+                    </p>
+                </article>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>Curso: Diseno y Desarrollo Web</p>
-        <p>Carrera: Licenciatura en Gestion de Tecnologia de la Informacion</p>
-        <p>Ano: 1er ano | 2026</p>
+    <footer class="site-footer">
+        <div class="footer-shell">
+            <p>Backend developer | AI developer | Lider de area AI | Participacion end-to-end en desarrollo</p>
+            <nav class="footer-nav" aria-label="Navegacion secundaria">
+                <a href="index.html">Inicio</a>
+                <a href="intereses.html">Intereses</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
     </footer>
 </body>
 </html>
